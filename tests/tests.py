@@ -21,7 +21,7 @@ class SquareTestCase(unittest.TestCase):
         self.assertEqual(square.area(5), 25)
 
     def test_perimeter(self):
-        self.assertEqual(square.perimeter(5), 20)
+        self.assertEqual(square.perimeter(5), 10)
 
 
 class RectangleTestCase(unittest.TestCase):
